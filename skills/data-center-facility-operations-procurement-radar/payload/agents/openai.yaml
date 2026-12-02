@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "数据中心机房运维招投标商机雷达【严选】"
+display_name_en: "Data Center Facility Operations Procurement Radar"
+short_description: "严选数据中心机房动力环境、巡检值守与专业维保商机"
+description: "严选数据中心机房运维招采线索，按机房场景和运维交付双重证据区分明确命中、待核验候选与纯建设/设备采购/泛IT运维噪声；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $data-center-facility-operations-procurement-radar 严选数据中心机房运维招投标商机，保留服务范围、设施系统和运维要求的核验状态。"
+examples_zh:
+  - "严选全国近30天数据中心机房运维项目，先看第1页。"
+  - "查江苏的数据机房动力环境、UPS和精密空调维保商机。"
+  - "分析近6个月数据中心机房运维中标线索，说明样本和金额口径。"
+examples_en:
+  - "Curate nationwide data center facility operations procurements from the past 30 days, starting with page one."
+  - "Find data room power, UPS and precision cooling maintenance opportunities in Jiangsu."
+  - "Analyze six months of data center facility operations awards and state the sample and amount basis."
+interface:
+  display_name: "数据中心机房运维招投标商机雷达【严选】"
+  short_description: "严选数据中心机房动力环境、巡检值守与专业维保商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $data-center-facility-operations-procurement-radar 严选数据中心机房运维商机。"
